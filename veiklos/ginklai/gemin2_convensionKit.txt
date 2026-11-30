@@ -1,0 +1,70 @@
+
+Savybė / Kriterijus	IMI Defense Kidon (K3)	FAB Defense KPOS G2C	Hera Arms Triarii
+Kilmės šalis	🇮🇱 Izraelis	🇮🇱 Izraelis	🇩🇪 Vokietija
+Pagrindinė medžiaga	Armuotas polimeras su metaliniais stiprinimais viduje.	6061-T6 aliuminio monolitas (išfrezuotas iš vieno gabalo) ir polimeras.	6061-T6 aviacinis aliuminis (aukščiausios kokybės vokiškas frezavimas).
+Svoris	Apie 3400 g (visas rinkinys su krepšiu/priedais).	Labai lengvas ir kompaktiškas – apie 1336 g.	Vidutinis – apie 1000–1300 g (priklausomai nuo buožės).
+Suderinamumas / Universalumas	Ypač universalus. Keičiant tik galinį adapterį (pvz., iš K3 į K1), tą patį korpusą pritaikysite virš 100 skirtingų pistoletų.	Konkrečiam modeliui. KPOS korpusas dažniausiai perkamas konkrečiai ginklų šeimai (pvz., Glock arba CZ).	Griežtai specifinis. Triarii gaminamas konkrečiam ginklo modeliui ir jo kartai (Generation). Jis idealiai apgaubia ginklą, bet neperdirbamas kitam.
+Ginklo įstatymas	Pistoletas įstumiamas iš galo ir užfiksuojamas varžtu/fiksatoriumi.	Greitas įstatymas nenaudojant įrankių (atlenkiama galinė dalis).	Greičiausias rinkoje (pasisukanti svirtis). Viršuje pasukama svirtis, korpusas atsidaro, įdedamas ginklas, uždaroma. Užtrunka ~5 sekundes.
+Užtaisymo rankenėlė	Juda kartu su spyna (gali būti perkeliama į kairę/dešinę pusę).	AR-15 stiliaus T-formos rankenėlė gale (nejuda šaudymo metu).	AR-15 stiliaus rankenėlė šone arba gale (nejuda šaudymo metu).
+
+
+Detalesnė analizė ir esminiai skirtumai
+
+1. Konstrukcija ir tvirtumas:
+	• Kidon remiasi polimeru, kuris puikiai sugeria smūgius, nerūdija ir yra malonesnis liesti šaltyje.
+	• KPOS G2C ir Triarii yra „premium“ klasės gaminiai iš aliuminio. Aliuminio korpusas užtikrina maksimalų standumą (tai svarbu, jei ant viršutinio bėgelio montuojate sunkesnę optiką – nėra jokio polimero lankstymosi).
+2. Dydis ir ergonomika:
+	• KPOS G2C yra pats kompaktiškiausias, dažnai naudojamas su į šoną užlenkiama plona buože (PDW koncepcija).
+	• Triarii išsiskiria vokiška surinkimo kokybe ir tolerancijomis. Jis neturi jokių laisvumų (klibėjimų), o ginklas jame sėdi kaip įlietas. Dažnai komplektuojamas su pilnaverčiu AR-15 buožės vamzdžiu (Buffer tube).
+3. Praktiškumas (Ateities perspektyva):
+	• Jei šiandien turite CZ Shadow 2, o rytoj nusipirksite Glock 17 ar Sig Sauer P320 – Kidon laimi vienu vartų skirtumu. Jums tereikės nusipirkti naują plastikinį adapterį už keliasdešimt eurų.
+	• Turint Triarii arba KPOS, pakeitus pistoletą į kitą markę, greičiausiai teks parduoti visą konversijos rinkinį ir pirkti naują.
+Kurios savybės jums svarbiausios – maksimalus konstrukcijos standumas (aliuminis), kompaktiškumas nešiojimui, ar galimybė ateityje sistemą pritaikyti kitam pistoletui?
+
+Kidon:
+https://www.gunsmoke.eu/conversion-kits/imi-defence-universal-kidon-conversion-kit-fde-k3-cz-75-shadow-01-shadow-2-p-09-p-07kopie
+https://www.youtube.com/watch?v=YcItb8TD5Ig
+https://www.youtube.com/watch?v=YcItb8TD5Ig
+https://imidefense.com/wp-content/uploads/2019/12/Kidon-User-Manual-Rev04.pdf
+
+Micro RONI:
+https://saudymocentras.lt/en/konversija-micro-roni-gen-4x-cz-p07-09-p10-and-beretta-apx-caa-tactical-en
+
+#HERA Arms Triarii
+https://www.youtube.com/watch?v=BF8E7aiLwlg
+https://www.youtube.com/watch?v=7qBFh4Y94q4&list=PLi-EFOdMD8U3k9NmoQ3Fm6GBzWfRZ_m1Y
+https://www.youtube.com/watch?v=7qBFh4Y94q4
+
+Hera-Arms Triarii RTU CZ 75 SP-01
+https://www.youtube.com/watch?v=aH8f-YCfJfM
+
+
+https://www.gunsmoke.eu/conversion-kits/triarii-rtu-cz-shadow-2
+https://www.gunsmoke.eu/conversion-kits/triarii-rtu-cz-shadow-sp01 610 euru
+https://armsco.fr/en/produit-15032-HERA-ARMS-TRIARII-RTU-stock 660 euru
+
+For shadow 2 or SP01, and only €577.99 *
+https://jagerblut.de/en/hera-arms-pistol-carbine-conversion-kit-triarii-rtu-4216?number=HA-10.16.01
+Reiktu uzklausti, kodel neturi shadow 1.
+
+https://www.frankonia.de/p/hera-arms/umr%C3%BCstsatz-triarii-rtu-sfu/2011380 738 euru
+
+https://www.mh-schietsport.nl/Hera-Arms-Triarii-Carbine-Conversion-Kit?Product=861586809&Lng=en# 659 euru
+
+
+https://targettalk.de/ratgeber/hera-arms-triarii-rtu-sfu-test €575.09 (RTU SFU),
+
+https://www.gunfinder.de/items/11943629?query=hera%20arms%20triarii%20shadow%201 717 eur
+
+https://sportwaffen-triebel.de/en/hera-arms/triarii-rtu--m-telekopschaft/-cz
+
+Bendrai paieska: https://www.gunfinder.de/search?query=hera+arms+triarii
+https://www.gunfinder.de/items/10901093
+
+https://www.gunsmoke.eu/hera-arms/?language=en shadow 1 isparduotas Triarii RTU CZ Shadow 1
+
+----
+Hera arms priedai: https://www.frankonia-b2b.com/en/brands/all/hera-arms/Items.html
+
+
+panaudotas: https://www.frankonia-kleinanzeigen.de/angebot/422175477508 €295.00 (negotiable)
