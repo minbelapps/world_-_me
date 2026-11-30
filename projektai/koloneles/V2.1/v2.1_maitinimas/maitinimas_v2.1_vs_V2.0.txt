@@ -1,0 +1,35 @@
+V2.0 – LRS-350-36
+Pramoninis maitinimo šaltinis su ventiliatoriumi
+
+
+
+
+
+
+
+
+
+
+V2.1 – UHP-350-36
+Kompaktiškas pasyviai aušinamas maitinimo šaltinis su PFC
+
+1. Techninių parametrų palyginimas
+Parametras	V2.0 LRS-350-36	V2.1 UHP-350-36
+Išėjimo įtampa	36 V	36 V
+Srovė	9,7 A	9,75 A
+Galia	349,2 W	351 W
+Efektyvumas (tipinis)	~88 %	94 %
+Aušinimas	Ventiliatorius	Pasyvus
+Aktyvus PFC	Ne	Taip
+Ripple & noise (maks.)	200 mV p-p	240 mV p-p
+Įtampos reguliavimas	32,4–39,6 V	34,2–37,8 V
+Matmenys	215 × 115 × 30 mm	220 × 62 × 31 mm
+Orientacinė kaina	~25 €	~84 €
+
+Šaltiniai: Mean Well techninės specifikacijos, Reichelt ir Dayton Audio. 
+meanwell.co.uk+3
+
+
+Vienas svarbus niuansas: UHP nėra geresnis absoliučiai visais parametrais. Jo maksimalus deklaruojamas išėjimo pulsacijų ir triukšmo lygis yra net šiek tiek didesnis. Todėl negalime teigti, kad jis automatiškai pagerins stiprintuvo garso kokybę.
+
+Tačiau mechaninio triukšmo, efektyvumo, šilumos išskyrimo ir integravimo į kolonėlę požiūriu tai labai perspektyvus patobulinimas.

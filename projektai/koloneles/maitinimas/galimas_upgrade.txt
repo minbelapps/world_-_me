@@ -1,0 +1,10 @@
+4. Ar galima rasti geresnį maitinimo bloką?
+Tikrai taip. Jeigu dabar optimizuotume būtent maitinimo dalį, ieškočiau sprendimo su tokiais parametrais:
+- 36 V DC.
+- 250–350 W galia.
+- Pasyvus aušinimas, be ventiliatoriaus.
+- Mažas ripple & noise.
+- Geras elektromagnetinių trikdžių slopinimas.
+- Apsauga nuo perkaitimo, perkrovos ir viršįtampio.
+- Tinkamumas garso aparatūrai.
+Nebūtinai reikia brangaus audiofilinio ar linijinio maitinimo bloko. Kokybiškas impulsinis maitinimo šaltinis gali puikiai atlikti šį darbą.

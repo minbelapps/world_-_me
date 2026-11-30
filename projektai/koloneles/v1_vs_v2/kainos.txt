@@ -1,0 +1,15 @@
+Orientacinė abiejų kolonėlių poros sąmata
+Komponentai	V1.0	V2.0
+Satori MW16P-4 ×4	700 €	700 €
+SB26ADC tweeter ×2	110 €	110 €
+Waveguide ×2	24 €	24 €
+Dayton KABD-4100 ×2	258 €	258 €
+Mean Well LRS-350-36 ×2	50 €	50 €
+Bass-reflex portai	20 €	40 €
+Akustinės slopinimo medžiagos	30 €	40 €
+Fanera / MDF	100 €	160 €
+Vidinės sąramos	20 €	40 €
+Elektronikos izoliavimas	–	40 €
+Jungtys, laidai, apsaugos	50 €	80 €
+Korpuso apdaila	100 €	120 €
+Bendra suma	1 462 €	1 662 €
