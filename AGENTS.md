@@ -10,6 +10,7 @@ Bendra projektų vystymo ir planavimo erdvė. Struktūra dar formuojama; neperd�
 - `.tools/mcp/*.example.*` yra neaktyvūs konfigūracijos pavyzdžiai, ne suteiktos prieigos ar leidimo keisti nustatymus įrodymas.
 - OAuth paslapčių, tokenų ir kitų prisijungimo duomenų į repozitoriją nekelti. `.tools/` laikyti aprašus, ne įdiegtas priklausomybes ar prisijungimo saugyklas.
 - Bendrauti lietuviškai. Keitimus, registravimą ir suteikiamų prieigų apimtį derinti su savininku; diagnozę galima atlikti atskirai.
+- Savininko techninis profilis ir aiškinimo stilius: programavime ir sistemų architektūroje – patyręs (senior dev / IT architektas), todėl kodo pagrindų neaiškinti ir vengti supaprastintų metaforų ar „pasakų“. Naujose srityse (pvz., elektronika, Arduino, laidai) – pradedantysis: aiškinti nuo nulio, bet tiksliai, fiziniu ir sisteminiu lygiu (kas su kuo sujungta, kur teka srovė, iškart apibrėžiant kiekvieną naujai paminėtą kontaktą, detalę ar būseną).
 - Commit / push tik savininkui patvirtinus konkretų rezultatą. Neįtraukti kitų agentų nepatvirtintų pakeitimų.
 - Pagrindiniai darbo rezultatai turi turėti kopiją už vien PC ribų. Sinchronizavimo ir kopijų tvarkos dar neįgyvendinome; jos nelaikyti automatiškai veikiančia.
 
