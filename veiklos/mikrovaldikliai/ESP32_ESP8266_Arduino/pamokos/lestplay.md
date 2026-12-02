@@ -1,6 +1,6 @@
 # Pratybos be WiFi – kol atkeliauja LED juostos
 
-Sudaryta 2026-12-01. Tikslas – su jau turima įranga kažką užprogramuoti ir **pamatyti arba išgirsti**, kad tai veikia. Pratybos išdėstytos taip, kad paskutinis pratimas būtų mažas akvariumo šviesos modelis ant stalo. Jame naudojami tie patys išvadai ir ta pati logika kaip [T4/T6 variantuose](akvariumo-led-T-variantai.md). Kai atkeliaus juostos, reikės pakeisti tik išėjimo dalį: vietoj mažų LED prijungti tranzistorius ir juostą.
+Sudaryta 2026-12-01. Tikslas – su jau turima įranga kažką užprogramuoti ir **pamatyti arba išgirsti**, kad tai veikia. Pratybos išdėstytos taip, kad paskutinis pratimas būtų mažas akvariumo šviesos modelis ant stalo. Jame naudojami tie patys išvadai ir ta pati logika kaip [T4/T6 variantuose](../akvariumo-led-T-variantai.md). Kai atkeliaus juostos, reikės pakeisti tik išėjimo dalį: vietoj mažų LED prijungti tranzistorius ir juostą.
 
 > Kodas parašytas šioms pratyboms ir **dar neišbandytas su jūsų plokštėmis**. Jei kas nors neveikia, žr. skyrių „Kai neveikia“.
 

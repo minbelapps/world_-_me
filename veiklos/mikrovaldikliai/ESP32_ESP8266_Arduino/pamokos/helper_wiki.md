@@ -1,6 +1,6 @@
 # Pagalbinė atmintinė (Helper Wiki) – Arduino ir `K1` rinkinys
 
-Sudaryta 2026-12-01. Trumpa praktinė atmintinė darbui su turimomis Arduino plokštėmis ([R1-turima-iranga.md](R1-turima-iranga.md)): kur rasti `5V` ir `GND`, kaip atpažinti detalių kojeles, kaip veikia maketinė plokštė ir ko saugotis jungiant laidus.
+Sudaryta 2026-12-01. Trumpa praktinė atmintinė darbui su turimomis Arduino plokštėmis ([R1-turima-iranga.md](../R1-turima-iranga.md)): kur rasti `5V` ir `GND`, kaip atpažinti detalių kojeles, kaip veikia maketinė plokštė ir ko saugotis jungiant laidus.
 
 Skirta naudoti šalia [lestplay.md](lestplay.md) ir [pratybos-judesys-garsas.md](pratybos-judesys-garsas.md).
 
@@ -44,7 +44,7 @@ Padėk plokštę (UNO, mėlyną P1 Mega ar juodą P2 Mega) prieš save taip, kad
 | **Relė** | Žr. perspėjimą žemiau! | Žr. perspėjimą žemiau! | Priklauso, ar dėžėje yra modulis ant plokštelės, ar grynas kubelis. |
 
 ### Svarbi pastaba apie relę tavo `K1` rinkinyje
-Dėžės dangčio nuotraukoje ([20261129_144545.jpg](starting_with/20261129_144545.jpg)) prie `Relay` nupieštas **grynas mėlynas relės kubelis (5 kojelės apačioje)**, o ne paruošta 3 kojelių relės plokštelė. Prieš jungiant pažiūrėk į dėžę:
+Dėžės dangčio nuotraukoje ([20261129_144545.jpg](../starting_with/20261129_144545.jpg)) prie `Relay` nupieštas **grynas mėlynas relės kubelis (5 kojelės apačioje)**, o ne paruošta 3 kojelių relės plokštelė. Prieš jungiant pažiūrėk į dėžę:
 - **Jei relė yra ant mažos plokštelės** su užrašais `VCC`, `GND`, `IN` (ir maža LED lempute) – galima jungti tiesiai į UNO (`5V`, `GND`, `D7`).
 - **Jei tai tik grynas mėlynas kubelis be plokštelės** – jo **negalima jungti tiesiai į UNO išvadą (`D7`)**, nes relės ritė ima per didelę srovę (~70 mA) ir išjungiant sukuria įtampos šuolį, kuris be papildomo tranzistoriaus (`2N2222A`) ir diodo (`1N4007`) gali sugadinti plokštės išvadą.
 

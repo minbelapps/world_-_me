@@ -1,6 +1,6 @@
 # Pratybos: įsijungė, pajudėjo, pasigirdo
 
-Sudaryta 2026-12-01. Šis failas papildo [lestplay.md](lestplay.md). Ten pratimai nuosekliai veda link akvariumo LED juostos, o čia tikslas kitas – **kuo paprasčiau ir greičiau pajusti gyvą rezultatą** su turimu `K1` rinkiniu ([R1-turima-iranga.md](R1-turima-iranga.md)): kažkas fiziškai **spragteli**, **pajuda** arba **sureaguoja į ranką**.
+Sudaryta 2026-12-01. Šis failas papildo [lestplay.md](lestplay.md). Ten pratimai nuosekliai veda link akvariumo LED juostos, o čia tikslas kitas – **kuo paprasčiau ir greičiau pajusti gyvą rezultatą** su turimu `K1` rinkiniu ([R1-turima-iranga.md](../R1-turima-iranga.md)): kažkas fiziškai **spragteli**, **pajuda** arba **sureaguoja į ranką**.
 
 > Kodas parašytas šiems pratimams ir **dar fiziškai neišbandytas su jūsų plokštėmis**. Prieš pradedant verta dirstelėti į `K1` dėžę ir patikrinti, ar pasirinktos dalys tikrai joje yra.
 
