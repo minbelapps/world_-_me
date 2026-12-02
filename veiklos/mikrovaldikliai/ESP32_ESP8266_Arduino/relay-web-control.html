@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arduino UNO – Serial / Relės valdymas</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --red: #ef4444;
+      --blue: #3b82f6;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+    }
+    .app {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.25rem;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+    .dot.connected { background: var(--green); }
+    button {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #fff;
+      background: #334155;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.05s;
+    }
+    button:hover:not(:disabled) { opacity: 0.9; }
+    button:active:not(:disabled) { transform: translateY(1px); }
+    button:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn-primary { background: var(--blue); border-color: var(--blue); }
+    .btn-on { background: var(--green); border-color: var(--green); color: #052e16; }
+    .btn-off { background: var(--red); border-color: var(--red); }
+    .btn-test { background: var(--amber); border-color: var(--amber); color: #451a03; }
+    input[type="text"], select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.95rem;
+    }
+    input[type="text"] { flex: 1; min-width: 160px; }
+    pre {
+      margin: 0;
+      padding: 12px;
+      height: 240px;
+      overflow-y: auto;
+      background: #020617;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.85rem;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .warn {
+      display: none;
+      background: #451a03;
+      border: 1px solid var(--amber);
+      color: #fde68a;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div id="unsupported" class="warn">
+      Ši naršyklė arba kontekstas nepalaiko <strong>Web Serial API</strong>.
+      Atidaryk šį failą per <strong>Chrome</strong> arba <strong>Edge</strong> naudodamas <code>http://localhost</code> (ne Firefox/Safari).
+    </div>
+
+    <div class="card">
+      <h1>Arduino UNO – Web Serial valdymas</h1>
+      <div class="row">
+        <select id="baud" title="Greitis (baud rate)">
+          <option value="9600" selected>9600 baud</option>
+          <option value="115200">115200 baud</option>
+        </select>
+        <button id="btnConnect" class="btn-primary">Prisijungti (COM)</button>
+        <button id="btnDisconnect" disabled>Atjungti</button>
+        <span class="status">
+          <span id="dot" class="dot"></span>
+          <span id="statusText">Neprijungta</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="margin-bottom: 12px;">
+        <button id="btnOn" class="btn-on" disabled>Įjungti (1)</button>
+        <button id="btnOff" class="btn-off" disabled>Išjungti (0)</button>
+        <button id="btnTest" class="btn-test" disabled>3× Testas (t)</button>
+      </div>
+      <div class="row">
+        <input id="customCmd" type="text" placeholder="Kita komanda (pvz. a, s, d, w, p)..." disabled>
+        <button id="btnSend" disabled>Siųsti</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content: space-between; margin-bottom: 8px;">
+        <strong>Serial logai (iš UNO)</strong>
+        <button id="btnClear" style="padding: 5px 10px; font-size: 0.8rem;">Išvalyti</button>
+      </div>
+      <pre id="log"></pre>
+    </div>
+
+    <div class="note">
+      <strong>Pastabos:</strong>
+      1) Prieš jungiantis uždaryk Arduino IDE <em>Serial Monitor</em> (vieną <code>COM</code> prievadą vienu metu laiko tik viena programa).
+      2) Prisijungus UNO automatiškai persikrauna dėl <code>DTR</code> (~1–2 s) ir atspausdina <code>setup()</code> logus.
+      3) Prieš naują <em>Upload</em> iš Arduino IDE spausk <strong>Atjungti</strong>, kad atlaisvintum <code>COM</code> prievadą.
+    </div>
+  </div>
+
+  <script>
+    const encoder = new TextEncoder();
+
+    let port = null;
+    let writer = null;
+    let reader = null;
+    let readableStreamClosed = null;
+
+    const el = {
+      unsupported: document.getElementById('unsupported'),
+      baud: document.getElementById('baud'),
+      btnConnect: document.getElementById('btnConnect'),
+      btnDisconnect: document.getElementById('btnDisconnect'),
+      dot: document.getElementById('dot'),
+      statusText: document.getElementById('statusText'),
+      btnOn: document.getElementById('btnOn'),
+      btnOff: document.getElementById('btnOff'),
+      btnTest: document.getElementById('btnTest'),
+      customCmd: document.getElementById('customCmd'),
+      btnSend: document.getElementById('btnSend'),
+      btnClear: document.getElementById('btnClear'),
+      log: document.getElementById('log'),
+    };
+
+    if (!('serial' in navigator)) {
+      el.unsupported.style.display = 'block';
+      el.btnConnect.disabled = true;
+    }
+
+    function appendLog(text) {
+      el.log.textContent += text;
+      el.log.scrollTop = el.log.scrollHeight;
+    }
+
+    function appendSystem(msg) {
+      const ts = new Date().toLocaleTimeString('lt-LT');
+      appendLog(`[${ts}] ${msg}\n`);
+    }
+
+    function setConnectedUI(connected) {
+      el.btnConnect.disabled = connected;
+      el.baud.disabled = connected;
+      el.btnDisconnect.disabled = !connected;
+      el.btnOn.disabled = !connected;
+      el.btnOff.disabled = !connected;
+      el.btnTest.disabled = !connected;
+      el.customCmd.disabled = !connected;
+      el.btnSend.disabled = !connected;
+      el.dot.classList.toggle('connected', connected);
+      el.statusText.textContent = connected ? 'Prisijungta' : 'Neprijungta';
+    }
+
+    async function readLoop() {
+      try {
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          if (value) appendLog(value);
+        }
+      } catch (err) {
+        appendSystem(`Skaitymo klaida: ${err.message}`);
+      } finally {
+        reader.releaseLock();
+      }
+    }
+
+    async function connect() {
+      try {
+        port = await navigator.serial.requestPort();
+        const baudRate = Number(el.baud.value);
+        await port.open({ baudRate });
+
+        writer = port.writable.getWriter();
+
+        const decoder = new TextDecoderStream();
+        readableStreamClosed = port.readable.pipeTo(decoder.writable);
+        reader = decoder.readable.getReader();
+
+        setConnectedUI(true);
+        appendSystem(`Prisijungta (${baudRate} baud). Laukiame UNO...`);
+
+        readLoop();
+      } catch (err) {
+        appendSystem(`Nepavyko prisijungti: ${err.message}`);
+        await disconnect();
+      }
+    }
+
+    async function disconnect() {
+      try {
+        if (reader) {
+          await reader.cancel();
+          if (readableStreamClosed) {
+            await readableStreamClosed.catch(() => {});
+          }
+          reader = null;
+          readableStreamClosed = null;
+        }
+        if (writer) {
+          writer.releaseLock();
+          writer = null;
+        }
+        if (port) {
+          await port.close();
+          port = null;
+          appendSystem('Atjungta. COM prievadas laisvas.');
+        }
+      } catch (err) {
+        appendSystem(`Atjungimo klaida: ${err.message}`);
+      } finally {
+        setConnectedUI(false);
+      }
+    }
+
+    async function send(cmd) {
+      if (!writer || !cmd) return;
+      try {
+        await writer.write(encoder.encode(cmd));
+        appendSystem(`-> Siųsta: "${cmd}"`);
+      } catch (err) {
+        appendSystem(`Siuntimo klaida: ${err.message}`);
+      }
+    }
+
+    el.btnConnect.addEventListener('click', connect);
+    el.btnDisconnect.addEventListener('click', disconnect);
+    el.btnOn.addEventListener('click', () => send('1'));
+    el.btnOff.addEventListener('click', () => send('0'));
+    el.btnTest.addEventListener('click', () => send('t'));
+    el.btnClear.addEventListener('click', () => { el.log.textContent = ''; });
+
+    el.btnSend.addEventListener('click', () => {
+      const val = el.customCmd.value.trim();
+      if (val) {
+        send(val);
+        el.customCmd.value = '';
+      }
+    });
+
+    el.customCmd.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') el.btnSend.click();
+    });
+
+    if ('serial' in navigator) {
+      navigator.serial.addEventListener('disconnect', (e) => {
+        if (e.target === port) {
+          appendSystem('USB įrenginys fiziškai atjungtas.');
+          disconnect();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
